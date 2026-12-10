@@ -1,0 +1,19 @@
+{
+  "name": "SocialCare — Donation & Social Assistance Management",
+  "short_name": "SocialCare",
+  "description": "Sistem Manajemen Donasi dan Bantuan Sosial untuk Yayasan dan Komunitas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#059669",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
